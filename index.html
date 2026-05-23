@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pigment Ball - Management System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-slate-50 font-sans">
+
+    <!-- VIEW 1: LANDING PAGE -->
+    <section id="view-landing" class="view min-h-screen">
+        <!-- Header -->
+        <header class="sticky top-0 z-50 flex justify-between items-center px-10 py-4 bg-white/80 backdrop-blur-md shadow-sm">
+            <div class="text-2xl font-bold text-indigo-700 tracking-wider">PIGMENT BALL</div>
+            <nav class="hidden md:flex gap-8 text-slate-600 font-medium">
+                <a href="#features" class="hover:text-indigo-600 transition">Features</a>
+                <a href="#vision" class="hover:text-indigo-600 transition">Vision</a>
+                <a href="#gallery" class="hover:text-indigo-600 transition">Gallery</a>
+            </nav>
+            <div class="flex gap-4">
+                <button onclick="navigateTo('login')" class="bg-indigo-600 text-white px-8 py-2.5 rounded-full font-medium hover:bg-indigo-700 transition shadow-md">
+                    Login
+                </button>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="max-w-6xl mx-auto flex flex-col items-center justify-center text-center py-32 px-4 reveal">
+            <h1 class="text-7xl font-extrabold text-slate-900 leading-tight mb-6">
+                Color Your Workflow <br/> with <span class="text-indigo-600">Pigment Ball.</span>
+            </h1>
+            <p class="text-xl text-slate-600 max-w-3xl leading-relaxed">
+                A vibrant, intelligent management ecosystem designed to harmonize your HR, Salary, and Taxation workflows. Experience a interface where data meets design.
+            </p>
+            <div class="mt-10 flex gap-4">
+                <button class="bg-slate-900 text-white px-10 py-4 rounded-xl font-bold hover:bg-slate-800 transition">Get Started</button>
+                <button class="border-2 border-slate-200 px-10 py-4 rounded-xl font-bold hover:bg-white transition">View Demo</button>
+            </div>
+        </section>
+
+        <!-- Trusted By Section -->
+        <section class="py-12 bg-white border-y border-slate-100 reveal">
+            <div class="max-w-6xl mx-auto px-10">
+                <p class="text-center text-sm font-semibold text-slate-400 uppercase tracking-widest mb-8">Trusted by industry leaders</p>
+                <div class="flex flex-wrap justify-center gap-12 md:gap-20 opacity-50 grayscale">
+                    <div class="text-2xl font-bold italic text-slate-600">TECHNO</div>
+                    <div class="text-2xl font-bold italic text-slate-600">GLOBALX</div>
+                    <div class="text-2xl font-bold italic text-slate-600">NEXUS</div>
+                    <div class="text-2xl font-bold italic text-slate-600">FLOW.CO</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detailed Features Section -->
+        <section id="features" class="py-24 max-w-6xl mx-auto px-10 reveal">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-slate-900 mb-4">Core Ecosystem</h2>
+                <p class="text-slate-500">Everything you need to manage your workforce in one place.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div class="flex gap-6">
+                    <div class="shrink-0 w-14 h-14 bg-blue-100 text-blue-600 rounded-2xl flex items-center justify-center"><i data-lucide="users-round"></i></div>
+                    <div>
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">Smart HR Lifecycle</h3>
+                        <p class="text-slate-600">From onboarding to exit interviews, manage the entire employee journey with automated document generation and digital signatures.</p>
+                    </div>
+                </div>
+                <div class="flex gap-6">
+                    <div class="shrink-0 w-14 h-14 bg-green-100 text-green-600 rounded-2xl flex items-center justify-center"><i data-lucide="wallet"></i></div>
+                    <div>
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">Precision Payroll</h3>
+                        <p class="text-slate-600">One-click salary disbursements with automated calculations for bonuses, overtime, and statutory deductions.</p>
+                    </div>
+                </div>
+                <div class="flex gap-6">
+                    <div class="shrink-0 w-14 h-14 bg-orange-100 text-orange-600 rounded-2xl flex items-center justify-center"><i data-lucide="timer"></i></div>
+                    <div>
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">Geo-Attendance</h3>
+                        <p class="text-slate-600">Real-time attendance tracking with GPS geofencing and facial recognition support for remote and on-site teams.</p>
+                    </div>
+                </div>
+                <div class="flex gap-6">
+                    <div class="shrink-0 w-14 h-14 bg-purple-100 text-purple-600 rounded-2xl flex items-center justify-center"><i data-lucide="shield-check"></i></div>
+                    <div>
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">Tax Automation</h3>
+                        <p class="text-slate-600">Stay compliant with ever-changing tax laws. Our engine automatically updates to reflect current local and federal regulations.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Future Vision Section -->
+        <section id="vision" class="bg-indigo-900 py-24 text-white reveal">
+            <div class="max-w-6xl mx-auto px-10">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold mb-4">The Road Ahead</h2>
+                    <p class="text-indigo-200">Our future vision for the Pigment Ball ecosystem.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="p-8 bg-indigo-800/50 rounded-2xl border border-indigo-700">
+                        <div class="bg-indigo-500 w-12 h-12 rounded-lg flex items-center justify-center mb-6"><i data-lucide="cpu"></i></div>
+                        <h3 class="text-xl font-bold mb-3">AI Predictions</h3>
+                        <p class="text-indigo-200 text-sm italic">Coming Q3 2024</p>
+                        <p class="mt-4 text-slate-300">Predictive attrition modeling and automated tax optimization using neural networks.</p>
+                    </div>
+                    <div class="p-8 bg-indigo-800/50 rounded-2xl border border-indigo-700">
+                        <div class="bg-indigo-500 w-12 h-12 rounded-lg flex items-center justify-center mb-6"><i data-lucide="smartphone"></i></div>
+                        <h3 class="text-xl font-bold mb-3">Mobile Harmony</h3>
+                        <p class="text-indigo-200 text-sm italic">In Development</p>
+                        <p class="mt-4 text-slate-300">Complete native iOS and Android experience for attendance and payroll on the go.</p>
+                    </div>
+                    <div class="p-8 bg-indigo-800/50 rounded-2xl border border-indigo-700">
+                        <div class="bg-indigo-500 w-12 h-12 rounded-lg flex items-center justify-center mb-6"><i data-lucide="globe"></i></div>
+                        <h3 class="text-xl font-bold mb-3">Global Compliance</h3>
+                        <p class="text-indigo-200 text-sm italic">Planned</p>
+                        <p class="mt-4 text-slate-300">Multi-currency and multi-jurisdiction tax support for international enterprises.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="py-24 bg-slate-100 reveal">
+            <div class="max-w-6xl mx-auto px-10 grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold text-slate-900 mb-6">What our partners say about us.</h2>
+                    <p class="text-lg text-slate-600">Join over 500+ companies that have transformed their management style with Pigment Ball.</p>
+                </div>
+                <div class="bg-white p-8 rounded-3xl shadow-xl italic text-slate-700 relative">
+                    <div class="text-6xl text-indigo-200 absolute -top-4 -left-2">"</div>
+                    <p class="text-xl relative z-10 leading-relaxed mb-6">Implementing Pigment Ball was the best operational decision we made this year. The tax module alone saved us 40+ hours of manual calculation every month.</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-slate-300 rounded-full"></div>
+                        <div>
+                            <p class="font-bold text-slate-900 not-italic">Sarah Jenkins</p>
+                            <p class="text-sm text-slate-500 not-italic">COO, GlobalX Logistics</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="py-24 max-w-4xl mx-auto px-10 reveal">
+            <h2 class="text-3xl font-bold text-center mb-12 text-slate-900">Frequently Asked Questions</h2>
+            <div class="space-y-6">
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                    <h4 class="font-bold text-slate-800">How secure is my data?</h4>
+                    <p class="mt-2 text-slate-600 text-sm">We use bank-grade AES-256 encryption and host all data on isolated cloud instances with 24/7 monitoring.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                    <h4 class="font-bold text-slate-800">Can I add custom modules?</h4>
+                    <p class="mt-2 text-slate-600 text-sm">Yes, our Enterprise plan allows for a custom API-first architecture where you can plug in your own proprietary tools.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="py-24 max-w-6xl mx-auto px-10 reveal">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-slate-900 mb-4">Product Snapshots</h2>
+                <p class="text-slate-500">A glimpse into the Pigment Ball interface.</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+                <div class="h-64 bg-slate-200 rounded-2xl overflow-hidden transition-all duration-500 hover:scale-105 shadow-md border-4 border-white">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=500" class="w-full h-full object-cover grayscale hover:grayscale-0 transition duration-700" alt="Dashboard">
+                </div>
+                <div class="h-64 bg-slate-200 rounded-2xl overflow-hidden transition-all duration-500 hover:scale-105 shadow-md border-4 border-white">
+                    <img src="https://images.unsplash.com/photo-1551288049-bbbda546697c?auto=format&fit=crop&q=80&w=500" class="w-full h-full object-cover grayscale hover:grayscale-0 transition duration-700" alt="Analytics">
+                </div>
+                <div class="h-64 bg-slate-200 rounded-2xl overflow-hidden transition-all duration-500 hover:scale-105 shadow-md border-4 border-white">
+                    <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&q=80&w=500" class="w-full h-full object-cover grayscale hover:grayscale-0 transition duration-700" alt="Team">
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-slate-900 text-slate-400 py-16 px-10">
+            <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+                <div class="col-span-1 md:col-span-2">
+                    <div class="text-2xl font-bold text-white mb-6">PIGMENT BALL</div>
+                    <p class="max-w-sm">Simplifying complex enterprise management with color, logic, and efficiency. Join thousands of teams optimizing their workflow.</p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-6">Links</h4>
+                    <ul class="space-y-4">
+                        <li><a href="#" class="hover:text-indigo-400">Features</a></li>
+                        <li><a href="#" class="hover:text-indigo-400">Pricing</a></li>
+                        <li><a href="#" class="hover:text-indigo-400">Vision</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-6">Support</h4>
+                    <ul class="space-y-4">
+                        <li><a href="#" class="hover:text-indigo-400">Documentation</a></li>
+                        <li><a href="#" class="hover:text-indigo-400">API Status</a></li>
+                        <li><a href="#" class="hover:text-indigo-400">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="max-w-6xl mx-auto mt-16 pt-8 border-t border-slate-800 text-sm text-center">
+                &copy; 2024 Pigment Ball Management Systems. All rights reserved.
+            </div>
+        </footer>
+    </section>
+
+    <!-- VIEW 2: LOGIN PAGE -->
+    <section id="view-login" class="view hidden min-h-screen flex items-center justify-center bg-slate-100">
+        <div class="bg-white p-10 rounded-2xl shadow-xl w-full max-w-md">
+            <h2 class="text-3xl font-bold text-center mb-8 text-slate-800">Welcome Back</h2>
+            <form onsubmit="handleLogin(event)" class="space-y-6">
+                <div>
+                    <label class="block text-sm font-medium text-slate-700">Email Address</label>
+                    <input type="email" required class="w-full mt-1 px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-indigo-500 outline-none">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-slate-700">Password</label>
+                    <input type="password" required class="w-full mt-1 px-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-indigo-500 outline-none">
+                </div>
+                <button type="submit" class="w-full bg-indigo-600 text-white py-3 rounded-lg font-bold hover:bg-indigo-700 transition">
+                    Sign In
+                </button>
+                <button type="button" onclick="navigateTo('landing')" class="w-full text-slate-500 text-sm mt-2">Back to Home</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- VIEW 3: DASHBOARD -->
+    <section id="view-dashboard" class="view hidden flex h-screen overflow-hidden">
+        <!-- Sidebar -->
+        <aside class="w-64 bg-slate-900 text-white flex flex-col shrink-0">
+            <div class="p-8 text-xl font-bold tracking-widest border-b border-slate-800">PB ADMIN</div>
+            <nav class="flex-1 p-4 space-y-1">
+                <a href="#" onclick="showModule('Overview')" class="flex items-center gap-3 px-4 py-3 rounded-lg bg-indigo-600 text-white"><i data-lucide="layout-dashboard"></i> Overview</a>
+                <a href="#" onclick="showModule('HR & Payroll System')" class="flex items-center gap-3 px-4 py-3 rounded-lg text-slate-400 hover:bg-slate-800 hover:text-white"><i data-lucide="briefcase"></i> HR & Payroll</a>
+                <a href="#" onclick="showModule('Attendance System')" class="flex items-center gap-3 px-4 py-3 rounded-lg text-slate-400 hover:bg-slate-800 hover:text-white"><i data-lucide="calendar-check"></i> Attendance</a>
+                <a href="#" onclick="showModule('Accounting System')" class="flex items-center gap-3 px-4 py-3 rounded-lg text-slate-400 hover:bg-slate-800 hover:text-white"><i data-lucide="calculator"></i> Accounting</a>
+                <a href="#" onclick="showModule('Inventory System')" class="flex items-center gap-3 px-4 py-3 rounded-lg text-slate-400 hover:bg-slate-800 hover:text-white"><i data-lucide="package"></i> Inventory</a>
+                <a href="#" onclick="showModule('Marketplace')" class="flex items-center gap-3 px-4 py-3 rounded-lg text-slate-400 hover:bg-slate-800 hover:text-white"><i data-lucide="plus-circle"></i> Add More</a>
+            </nav>
+            <div class="p-4 border-t border-slate-800">
+                <button onclick="navigateTo('landing')" class="flex items-center gap-3 px-4 py-3 text-slate-400 hover:text-red-400"><i data-lucide="log-out"></i> Logout</button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="flex-1 p-10 overflow-y-auto">
+            <div id="module-container">
+                <div class="relative text-center mb-16 portal-header">
+                    <button onclick="showModule('Management')" class="absolute right-4 top-0 flex items-center gap-2 bg-white px-5 py-2.5 rounded-2xl shadow-sm border border-slate-100 text-slate-600 hover:text-indigo-600 hover:shadow-md transition-all font-bold text-sm">
+                        <i data-lucide="settings"></i> Manage Portal
+                    </button>
+                    <h1 id="module-title" class="text-5xl font-black text-slate-900 tracking-tight mb-4">System Portal</h1>
+                    <p id="module-desc" class="text-slate-500 text-lg max-w-2xl mx-auto italic">Select a dedicated workspace to begin.</p>
+                </div>
+                
+                <!-- Module Grid (Visible only on Overview) -->
+                <div id="overview-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto px-4">
+                    <div onclick="showModule('HR & Payroll System')" class="bg-white p-10 rounded-3xl shadow-sm border border-slate-100 hover:shadow-2xl hover:-translate-y-2 cursor-pointer transition-all group">
+                        <div class="w-16 h-16 bg-indigo-600 text-white rounded-2xl flex items-center justify-center text-3xl mb-6 shadow-lg group-hover:rotate-6 transition-transform">💼</div>
+                        <h3 class="text-2xl font-bold text-slate-800">HR & Payroll</h3>
+                        <p class="text-slate-500 mt-2 text-sm">Manage staff, payroll, and statutory taxes.</p>
+                    </div>
+                    <div onclick="showModule('Attendance System')" class="bg-white p-10 rounded-3xl shadow-sm border border-slate-100 hover:shadow-2xl hover:-translate-y-2 cursor-pointer transition-all group">
+                        <div class="w-16 h-16 bg-orange-500 text-white rounded-2xl flex items-center justify-center text-3xl mb-6 shadow-lg group-hover:rotate-6 transition-transform">📅</div>
+                        <h3 class="text-2xl font-bold text-slate-800">Attendance</h3>
+                        <p class="text-slate-500 mt-2 text-sm">Track real-time check-ins and leave requests.</p>
+                    </div>
+                    <div onclick="showModule('Accounting System')" class="bg-white p-10 rounded-3xl shadow-sm border border-slate-100 hover:shadow-2xl hover:-translate-y-2 cursor-pointer transition-all group">
+                        <div class="w-16 h-16 bg-green-600 text-white rounded-2xl flex items-center justify-center text-3xl mb-6 shadow-lg group-hover:rotate-6 transition-transform">📈</div>
+                        <h3 class="text-2xl font-bold text-slate-800">Accounting</h3>
+                        <p class="text-slate-500 mt-2 text-sm">Ledgers, balance sheets, and cash flow reports.</p>
+                    </div>
+                    <div onclick="showModule('Inventory System')" class="bg-white p-10 rounded-3xl shadow-sm border border-slate-100 hover:shadow-2xl hover:-translate-y-2 cursor-pointer transition-all group">
+                        <div class="w-16 h-16 bg-blue-600 text-white rounded-2xl flex items-center justify-center text-3xl mb-6 shadow-lg group-hover:rotate-6 transition-transform">📦</div>
+                        <h3 class="text-2xl font-bold text-slate-800">Inventory</h3>
+                        <p class="text-slate-500 mt-2 text-sm">Stock tracking, orders, and supply management.</p>
+                    </div>
+                    <div onclick="showModule('Marketplace')" class="bg-slate-50 p-10 rounded-3xl border-2 border-dashed border-slate-200 hover:border-indigo-300 hover:bg-white cursor-pointer transition-all group">
+                        <div class="w-16 h-16 bg-slate-200 text-slate-500 rounded-2xl flex items-center justify-center text-3xl mb-6 group-hover:bg-indigo-100 group-hover:text-indigo-600 transition-colors italic">➕</div>
+                        <h3 class="text-2xl font-bold text-slate-400 group-hover:text-indigo-600">Marketplace</h3>
+                        <p class="text-slate-400 mt-2 text-sm">Activate new enterprise features.</p>
+                    </div>
+                </div>
+
+                <!-- Management View -->
+                <div id="management-view" class="hidden max-w-4xl mx-auto">
+                    <div class="bg-white rounded-3xl shadow-xl border border-slate-100 overflow-hidden">
+                        <table class="w-full text-left">
+                            <thead class="bg-slate-50 border-b border-slate-100">
+                                <tr>
+                                    <th class="px-6 py-4 text-xs font-bold text-slate-400 uppercase tracking-wider">User Account</th>
+                                    <th class="px-6 py-4 text-xs font-bold text-slate-400 uppercase tracking-wider">Role</th>
+                                    <th class="px-6 py-4 text-xs font-bold text-slate-400 uppercase tracking-wider">Assigned Modules</th>
+                                    <th class="px-6 py-4 text-xs font-bold text-slate-400 uppercase tracking-wider text-right">Action</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-100">
+                                <tr>
+                                    <td class="px-6 py-4"><div class="font-bold">John Admin</div><div class="text-xs text-slate-400">admin@pb.com</div></td>
+                                    <td class="px-6 py-4"><span class="bg-blue-100 text-blue-700 px-2 py-1 rounded text-[10px] font-black">ADMIN ACCESS</span></td>
+                                    <td class="px-6 py-4 text-xs">HR, Payroll, Inventory</td>
+                                    <td class="px-6 py-4 text-right"><button class="text-indigo-600 font-bold text-sm">Modify</button></td>
+                                </tr>
+                                <tr>
+                                    <td class="px-6 py-4"><div class="font-bold">Jane Staff</div><div class="text-xs text-slate-400">jane@pb.com</div></td>
+                                    <td class="px-6 py-4"><span class="bg-slate-100 text-slate-600 px-2 py-1 rounded text-[10px] font-black">USER ACCESS</span></td>
+                                    <td class="px-6 py-4 text-xs">Attendance Only</td>
+                                    <td class="px-6 py-4 text-right"><button class="text-indigo-600 font-bold text-sm">Modify</button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <div class="p-6 bg-slate-50 border-t border-slate-100 text-right">
+                            <button onclick="showModule('Overview')" class="text-slate-500 mr-4 font-bold">Cancel</button>
+                            <button class="bg-indigo-600 text-white px-6 py-2 rounded-xl font-bold hover:bg-indigo-700">Apply Changes</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

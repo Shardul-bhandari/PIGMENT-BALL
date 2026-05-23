@@ -1,0 +1,42 @@
+/* Smooth transitions for the single-page feel */
+.view {
+    transition: opacity 0.3s ease-in-out;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Scroll Reveal Animations */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease-out;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Smooth Scroll for anchor links */
+html {
+    scroll-behavior: smooth;
+}
+
+.gallery-img:hover {
+    transform: scale(1.05);
+}
+
+/* Feature Icons Animation */
+[data-lucide] {
+    stroke-width: 2.5;
+    transition: transform 0.3s ease;
+}
+
+.bg-white:hover [data-lucide] {
+    transform: scale(1.2) rotate(5deg);
+}
+
+/* Smooth Section Transitions */
+section { position: relative; }
